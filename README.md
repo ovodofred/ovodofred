@@ -47,6 +47,9 @@ I turn public health data into clear, reproducible evidence. I work with R, SPSS
 - Email: ovodofred@gmail.com
 - LinkedIn: [linkedin.com/in/ovodofred-biostatistician](https://www.linkedin.com/in/ovodofred-biostatistician/)
 - GitHub: [github.com/ovodofred](https://github.com/ovodofred)
+- X (Twitter): [@ovodofred](https://x.com/ovodofred)
+- Instagram: [@ovodo.pr](https://www.instagram.com/ovodo.pr/)
+- YouTube: [@ovodofred](https://www.youtube.com/@ovodofred)
 
 ---
 
